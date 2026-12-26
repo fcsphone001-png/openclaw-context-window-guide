@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+/local/
+/private/
+/work/
+*.bak
+*.log
+openclaw.json
+openclaw.json5
+catalog.json
+current.json
+plan.json
+after.json
